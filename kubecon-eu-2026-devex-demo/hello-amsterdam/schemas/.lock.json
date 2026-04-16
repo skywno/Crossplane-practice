@@ -1,0 +1,1 @@
+{"packages":{"fs:///home/gyeha/Personal/gitops/crossplane-practice/hello-amsterdam/apis":"79b5cebd95ee4c6143623a87f9e7b4f2645eab67dfb64511c2d9f6a5d539f703","k8s://v1.35.0":"v1.35.0","xpkg://xpkg.crossplane.io/crossplane-contrib/function-auto-ready:\u003e=v0.0.0":"sha256:fd7562f23622017587dc764af229752c381a7228deb73bc777b3644ee2e77562"}}

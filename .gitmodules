@@ -1,0 +1,8 @@
+[submodule "kubecon-eu-2026-devex-demo/crossplane"]
+	path = kubecon-eu-2026-devex-demo/crossplane
+	url = https://github.com/adamwg/crossplane.git
+	branch = awg/devex-poc
+[submodule "kubecon-eu-2026-devex-demo/xprin"]
+	path = kubecon-eu-2026-devex-demo/xprin
+	url = https://github.com/adamwg/xprin.git
+	branch = awg/devex-poc
